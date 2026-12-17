@@ -96,13 +96,11 @@ Ouvrez ensuite **`http://127.0.0.1:8000`** dans votre navigateur.
 
 GitHub Pages n'héberge que des sites statiques (sans Python). Pour partager une **URL web interactive** avec votre professeur :
 
-### Option A — Render (Recommandé, 100 % gratuit)
-1. Poussez ce dossier (`agent_ai`) sur un dépôt GitHub (`.gitignore` exclut automatiquement les 478 Mo de PDFs bruts tout en conservant `data/fiscal_knowledge.db` de 56 Mo, donc le moteur de recherche fonctionne immédiatement).
-2. Sur [Render.com](https://render.com), cliquez sur **New → Blueprint** (ou **Web Service**) et connectez votre dépôt GitHub (`render.yaml` est déjà configuré).
-3. Ajoutez optionnellement `GEMINI_API_KEY` dans les variables d'environnement Render (ou laissez l'utilisateur saisir sa clé dans l'interface).
+### Option A — Streamlit Community Cloud (Recommandé : 100 % gratuit, sans carte bancaire)
+1. Poussez ce dossier (`agent_ai`) sur un dépôt GitHub (`.gitignore` exclut automatiquement les 478 Mo de PDFs bruts tout en conservant `data/fiscal_knowledge.db` de 56 Mo).
+2. Connectez-vous avec GitHub sur **[share.streamlit.io](https://share.streamlit.io)** et cliquez sur **Create app**.
+3. Sélectionnez votre dépôt, branche `main`, et **Main file path** : `streamlit_app.py`.
+4. *(Optionnel)* Dans **Advanced settings → Secrets**, ajoutez `GEMINI_API_KEY = "votre_cle"` pour que votre professeur n'ait rien à saisir.
 
-### Option B — Hugging Face Spaces (Docker gratuit)
-1. Créez un Space **Docker** sur Hugging Face et liez/poussez ce dépôt (`Dockerfile` écoute automatiquement sur le port `7860`).
-
-### Option C — GitHub Codespaces (Exécution 1-clic sur GitHub)
-Ouvrez le dépôt sur GitHub → **Code → Codespaces → Create codespace**, puis exécutez `python app.py` et ouvrez le port `8000` redirigé.
+### Option B — Render (Web Service FastAPI)
+1. Sur [Render.com](https://render.com), cliquez sur **New + → Web Service**, connectez votre dépôt GitHub et sélectionnez le plan **Free** (`pip install -r requirements.txt` / `uvicorn app:app --host 0.0.0.0 --port $PORT`).
