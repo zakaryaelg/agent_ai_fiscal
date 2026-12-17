@@ -1,0 +1,109 @@
+# Extraction Droit & Fiscalité — Synthèse du Corpus PDF
+
+- **Documents indexés** : 80
+- **Pages totales** : 13161 (12883 avec texte extractible)
+- **Segments (chunks FTS5)** : 23136
+
+## Répartition par catégorie
+- **Loi de Finances & Budget** : 32 PDF(s)
+- **Droit Commercial, Sociétés & Réglementation** : 17 PDF(s)
+- **Notes Circulaires & Doctrine DGI** : 13 PDF(s)
+- **Modèles, Statuts & Liasses** : 7 PDF(s)
+- **Code Général des Impôts (CGI)** : 5 PDF(s)
+- **Fiscalité Locale, Douanes & Change** : 3 PDF(s)
+- **Droit Social & CNSS** : 2 PDF(s)
+- **TVA & Remboursement** : 1 PDF(s)
+
+## Thématiques fiscales détectées
+- **TVA (Taxe sur la Valeur Ajoutée)** : présent dans 36 document(s)
+- **Douanes & Change** : présent dans 33 document(s)
+- **Droits d'Enregistrement & Timbre** : présent dans 31 document(s)
+- **IS (Impôt sur les Sociétés)** : présent dans 30 document(s)
+- **IR (Impôt sur le Revenu)** : présent dans 29 document(s)
+- **Exonérations & Incitations** : présent dans 26 document(s)
+- **Fiscalité Locale** : présent dans 22 document(s)
+- **Retenue à la Source (RAS)** : présent dans 17 document(s)
+- **CNSS & Sécurité Sociale** : présent dans 15 document(s)
+- **Contrôle & Contentieux Fiscal** : présent dans 15 document(s)
+
+## Liste des documents extraits
+- **Code Général des Impôts 2021.pdf** (`Code Général des Impôts (CGI)`, 680 pages, 5.81 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Code Général des Impôts 2022.pdf** (`Code Général des Impôts (CGI)`, 668 pages, 5.47 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Code Général des Impôts 2023.pdf** (`Code Général des Impôts (CGI)`, 694 pages, 5.62 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Code Général des Impôts 2024.pdf** (`Code Général des Impôts (CGI)`, 726 pages, 5.9 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Code Général des impôts 2025.pdf** (`Code Général des Impôts (CGI)`, 750 pages, 5.96 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Code pénal V 15.09.2011.pdf** (`Droit Commercial, Sociétés & Réglementation`, 237 pages, 2.3 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Dahir des obligations et contrats.pdf** (`Droit Commercial, Sociétés & Réglementation`, 141 pages, 0.79 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Décret n° 2.23.1.pdf** (`Droit Commercial, Sociétés & Réglementation`, 6 pages, 0.36 Mo) — CNSS & Sécurité Sociale
+- **Loi 03-22.pdf** (`Droit Commercial, Sociétés & Réglementation`, 5 pages, 0.24 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Loi 15-89.pdf** (`Droit Commercial, Sociétés & Réglementation`, 11 pages, 0.86 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Loi 15-95 - V 12.2019.pdf** (`Droit Commercial, Sociétés & Réglementation`, 265 pages, 1.57 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Loi 17-95 Version consolidée 19.08.2021.pdf** (`Droit Commercial, Sociétés & Réglementation`, 176 pages, 2.09 Mo) — Contrôle & Contentieux Fiscal
+- **Loi 34-03 relative aux établissements de crédit.pdf** (`Droit Commercial, Sociétés & Réglementation`, 36 pages, 0.45 Mo) — Douanes & Change
+- **Loi 44-03 modifiant et complétant la loi 9-88.pdf** (`Droit Commercial, Sociétés & Réglementation`, 3 pages, 0.01 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Loi 5-96 - V 08.2021.pdf** (`Droit Commercial, Sociétés & Réglementation`, 56 pages, 1.21 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Loi 9-88 relative aux obligations comptables des commerçants.pdf** (`Droit Commercial, Sociétés & Réglementation`, 6 pages, 0.11 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Nouvelles règles de la sécurité sociale.pdf** (`Droit Commercial, Sociétés & Réglementation`, 11 pages, 7.37 Mo) — CNSS & Sécurité Sociale, Exonérations & Incitations
+- **Receuil des textes législatifs et réglementaires - EC.pdf** (`Droit Commercial, Sociétés & Réglementation`, 544 pages, 2.6 Mo) — Droits d'Enregistrement & Timbre, Douanes & Change
+- **Recueil DGI - Q & A - La taxe sur la valeur ajoutée.pdf** (`Droit Commercial, Sociétés & Réglementation`, 413 pages, 3.7 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Retenue à la Source (RAS), Douanes & Change
+- **Recueil des textes législatifs et réglementaires - AMMC - Décembre 2019.pdf** (`Droit Commercial, Sociétés & Réglementation`, 567 pages, 5.29 Mo) — Contrôle & Contentieux Fiscal
+- **Recueil des textes législatifs et réglementaires - EC.pdf** (`Droit Commercial, Sociétés & Réglementation`, 544 pages, 2.6 Mo) — Droits d'Enregistrement & Timbre, Douanes & Change
+- **Réforme de la loi SA suite à l_adoption de la loi 19-20.pdf** (`Droit Commercial, Sociétés & Réglementation`, 7 pages, 0.46 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Code de travail.pdf** (`Droit Social & CNSS`, 129 pages, 0.57 Mo) — Droits d'Enregistrement & Timbre, Fiscalité Locale, CNSS & Sécurité Sociale
+- **Receuil des textes législatifs CNSS.pdf** (`Droit Social & CNSS`, 95 pages, 0.32 Mo) — Droits d'Enregistrement & Timbre, Fiscalité Locale, CNSS & Sécurité Sociale
+- **Code des Douanes et Impôts Indirects 2022.pdf** (`Fiscalité Locale, Douanes & Change`, 366 pages, 3.28 Mo) — Douanes & Change, Contrôle & Contentieux Fiscal, Exonérations & Incitations
+- **Instruction Générale des Opérations de Change 2022.pdf** (`Fiscalité Locale, Douanes & Change`, 177 pages, 1.88 Mo) — IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Retenue à la Source (RAS), Fiscalité Locale, Douanes & Change
+- **Loi 47-06 relative à la fiscalité des collectivités locales.pdf** (`Fiscalité Locale, Douanes & Change`, 143 pages, 0.59 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Fiscalité Locale, Douanes & Change
+- **Budget Citoyen - Dépliant.pdf** (`Loi de Finances & Budget`, 3 pages, 3.01 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée)
+- **Budget Citoyen - Loi de Finances 2022.pdf** (`Loi de Finances & Budget`, 59 pages, 12.67 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Douanes & Change
+- **Budget Citoyen - PLF 2022.pdf** (`Loi de Finances & Budget`, 53 pages, 12.37 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Douanes & Change
+- **Capital humain et croissance économique - Quelles implications pour le Maroc.pdf** (`Loi de Finances & Budget`, 20 pages, 1.64 Mo) — IS (Impôt sur les Sociétés)
+- **Corps PLF 2022.pdf** (`Loi de Finances & Budget`, 89 pages, 0.81 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Fiscalité Locale
+- **Discours MEF au parlement V 25.10.2021.pdf** (`Loi de Finances & Budget`, 18 pages, 0.56 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Dépenses du budget général Tome I.pdf** (`Loi de Finances & Budget`, 717 pages, 7.62 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Dépenses du budget général Tome II.pdf** (`Loi de Finances & Budget`, 577 pages, 5.26 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Dépenses du budget général Tome III.pdf** (`Loi de Finances & Budget`, 617 pages, 7.32 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Exposé MEF PLF 2022 V 26.10.2021.pdf** (`Loi de Finances & Budget`, 26 pages, 1.25 Mo) — IS (Impôt sur les Sociétés), Douanes & Change
+- **Loi de Finances 2022.pdf** (`Loi de Finances & Budget`, 98 pages, 1.05 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Fiscalité Locale
+- **Mesures fiscales LF 2023.pdf** (`Loi de Finances & Budget`, 21 pages, 0.73 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note MEF sur LF 2025.pdf** (`Loi de Finances & Budget`, 16 pages, 0.62 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note d_orientation du chef de gouvernement au sujet PLF 2022.pdf** (`Loi de Finances & Budget`, 12 pages, 0.63 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Note de présentation - PLF 2025.pdf** (`Loi de Finances & Budget`, 203 pages, 76.25 Mo) — Droits d'Enregistrement & Timbre, Douanes & Change
+- **Note de présentation PLF 2022 - V 25.10.2021.pdf** (`Loi de Finances & Budget`, 185 pages, 43.31 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Douanes & Change
+- **Note sur la répartition régionale de l_investissement - Synthèse.pdf** (`Loi de Finances & Budget`, 7 pages, 0.27 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Note sur la répartition régionale de l_investissement.pdf** (`Loi de Finances & Budget`, 117 pages, 24.08 Mo) — IR (Impôt sur le Revenu)
+- **Note sur les dépenses relatives aux charges communes.pdf** (`Loi de Finances & Budget`, 25 pages, 4.2 Mo) — TVA (Taxe sur la Valeur Ajoutée)
+- **Principales mesures fiscales LF 2025.pdf** (`Loi de Finances & Budget`, 41 pages, 0.68 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Rapport d_exécution budgétaire et du cadrage macroéconomique triennal.pdf** (`Loi de Finances & Budget`, 36 pages, 8.5 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Douanes & Change
+- **Rapport sur la compensation.pdf** (`Loi de Finances & Budget`, 45 pages, 8.13 Mo) — Douanes & Change, CNSS & Sécurité Sociale
+- **Rapport sur la dette publique.pdf** (`Loi de Finances & Budget`, 79 pages, 2.36 Mo) — TVA (Taxe sur la Valeur Ajoutée)
+- **Rapport sur le budget axé sur les résultats tenant compte de l_aspect Genre.pdf** (`Loi de Finances & Budget`, 101 pages, 26.58 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Rapport sur le foncier public mobilisé pour l_investissement.pdf** (`Loi de Finances & Budget`, 63 pages, 6.83 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Rapport sur les comptes spéciaux du Trésor.pdf** (`Loi de Finances & Budget`, 107 pages, 21.52 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Douanes & Change
+- **Rapport sur les dépenses fiscales.pdf** (`Loi de Finances & Budget`, 113 pages, 2.02 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Douanes & Change
+- **Rapport sur les ressources humaines.pdf** (`Loi de Finances & Budget`, 53 pages, 12.76 Mo) — Douanes & Change
+- **Rapport sur les services de l_Etat gérés de manière autonome.pdf** (`Loi de Finances & Budget`, 91 pages, 19.01 Mo) — Douanes & Change
+- **Rapport sur les établissements et entreprises publics.pdf** (`Loi de Finances & Budget`, 156 pages, 17.67 Mo) — TVA (Taxe sur la Valeur Ajoutée), Fiscalité Locale, CNSS & Sécurité Sociale
+- **Rapport économique et financier.pdf** (`Loi de Finances & Budget`, 121 pages, 39.11 Mo) — TVA (Taxe sur la Valeur Ajoutée), CNSS & Sécurité Sociale
+- **Réponse MEF au parlement V 13.11.2021.pdf** (`Loi de Finances & Budget`, 25 pages, 0.46 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Liasse fiscale Rabat Zoo 2015.pdf** (`Modèles, Statuts & Liasses`, 25 pages, 0.22 Mo) — IS (Impôt sur les Sociétés), TVA (Taxe sur la Valeur Ajoutée)
+- **PV AGO °1 - Exemple.pdf** (`Modèles, Statuts & Liasses`, 6 pages, 1.03 Mo) — Aucun mot-clé fiscal majeur détecté
+- **PV AGO °2 - Exemple.pdf** (`Modèles, Statuts & Liasses`, 4 pages, 1.97 Mo) — Aucun mot-clé fiscal majeur détecté
+- **PV Conseil d_administration °1 - Exemple.pdf** (`Modèles, Statuts & Liasses`, 6 pages, 2.17 Mo) — Aucun mot-clé fiscal majeur détecté
+- **PV Conseil d_administration °2 - Exemple.pdf** (`Modèles, Statuts & Liasses`, 4 pages, 0.98 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Status SA - Modèle.pdf** (`Modèles, Statuts & Liasses`, 30 pages, 9.44 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Status SARL - Modèle.pdf** (`Modèles, Statuts & Liasses`, 5 pages, 0.63 Mo) — Aucun mot-clé fiscal majeur détecté
+- **La note de services relative aux indemnités exonérées (DGI - CNSS).pdf** (`Notes Circulaires & Doctrine DGI`, 11 pages, 0.82 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Note RAS TVA.pdf** (`Notes Circulaires & Doctrine DGI`, 3 pages, 1.67 Mo) — TVA (Taxe sur la Valeur Ajoutée), Retenue à la Source (RAS)
+- **Note circulaire 1-G-11 du BKAM.pdf** (`Notes Circulaires & Doctrine DGI`, 4 pages, 0.62 Mo) — Aucun mot-clé fiscal majeur détecté
+- **Note circulaire 19-G-2002 du BKAM.pdf** (`Notes Circulaires & Doctrine DGI`, 9 pages, 0.04 Mo) — Droits d'Enregistrement & Timbre
+- **Note circulaire 717 - Tome 1.pdf** (`Notes Circulaires & Doctrine DGI`, 547 pages, 4.54 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note circulaire 717 - Tome 2.pdf** (`Notes Circulaires & Doctrine DGI`, 329 pages, 2.59 Mo) — TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Fiscalité Locale, Douanes & Change, Exonérations & Incitations
+- **Note circulaire 717 - Tome 3.pdf** (`Notes Circulaires & Doctrine DGI`, 364 pages, 2.84 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Fiscalité Locale
+- **Note circulaire 721.pdf** (`Notes Circulaires & Doctrine DGI`, 71 pages, 1.02 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note circulaire 731 relative aux dispositions fiscales de la loi de finances 2021.pdf** (`Notes Circulaires & Doctrine DGI`, 29 pages, 1.18 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note circulaire 732 relative aux dispositions fiscales de la loi de finances 2022.pdf** (`Notes Circulaires & Doctrine DGI`, 48 pages, 1.86 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Fiscalité Locale
+- **Note circulaire 733 relative aux dispositions fiscales de la loi de finances 2023.pdf** (`Notes Circulaires & Doctrine DGI`, 94 pages, 1.77 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note circulaire 735 relative aux mesures fiscales de la loi de finances 2024.pdf** (`Notes Circulaires & Doctrine DGI`, 64 pages, 1.52 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Note circulaire 736 relative aux mesures fiscales de la loi de finances 2025.pdf** (`Notes Circulaires & Doctrine DGI`, 66 pages, 1.17 Mo) — IS (Impôt sur les Sociétés), IR (Impôt sur le Revenu), TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Retenue à la Source (RAS)
+- **Guide de remboursement de la TVA.pdf** (`TVA & Remboursement`, 92 pages, 3.21 Mo) — TVA (Taxe sur la Valeur Ajoutée), Droits d'Enregistrement & Timbre, Fiscalité Locale, Douanes & Change, Contrôle & Contentieux Fiscal

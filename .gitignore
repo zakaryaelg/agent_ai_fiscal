@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw PDFs (478 MB) are excluded so the repo stays lightweight on GitHub.
+# The pre-extracted SQLite FTS5 index (data/fiscal_knowledge.db, 56 MB) and
+# JSON/Markdown summaries are committed so the AI agent works out of the box.
+Droit & Fiscalité/
+uploads/*.pdf
